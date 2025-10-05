@@ -153,12 +153,13 @@ footer {
 
 /* ===== RESPONSIVIDADE ===== */
 @media (max-width: 768px) {
+
+  /* Menu */
   .navbar {
     flex-direction: column;
   }
-
   .nav-links {
-    flex-direction: row; /* mantém as abas do menu na horizontal */
+    flex-direction: row;
     flex-wrap: wrap;
     justify-content: center;
     gap: 15px;
@@ -168,23 +169,23 @@ footer {
     font-size: 1.5rem;
   }
 
-  /* mantém as abas lado a lado, mas adaptando largura */
-  .content-box, 
+  /* ===== CONTENT-BOX ===== */
+  .content-box,
   .content-box.reverse {
-    flex-direction: row; /* força lado a lado, não row-reverse */
-    flex-wrap: wrap;     /* permite quebrar se necessário */
-    gap: 15px;
-    justify-content: center;
+    flex-direction: column; /* imagem em cima, texto embaixo */
+    align-items: center;    /* centraliza tudo */
+    gap: 20px;
   }
 
   .small-img {
-    width: 45%; /* ocupa metade da tela cada imagem */
-    max-width: none;
-    display: block;
+    width: 90%;       /* imagem maior e responsiva */
+    max-width: 400px; /* limita tamanho máximo */
+    border-radius: 12px;
   }
 
   .text {
-    width: 50%; /* ocupa a outra metade da tela */
-    min-width: unset;
+    width: 95%;       /* texto centralizado e maior */
+    text-align: center;
+    font-size: 1rem;  /* aumenta a legibilidade */
   }
 }
